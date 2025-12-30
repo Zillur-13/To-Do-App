@@ -1,0 +1,49 @@
+body{
+   background-color: black;
+}
+
+
+#inputBox {
+   color: blue;
+   font-weight: bold;
+   font-size: 16px;
+   font-family: monospace;
+   height: 30px;
+   width: 200px;
+   border-radius: 5px;
+   box-shadow: 2px 2px 5px rgb(173, 172, 172);
+   padding: 5px;
+   border: none;
+  
+}
+
+.createLi {
+  margin-top: 20px;
+  font-family: monospace;
+  font-weight: bold;
+  font-size: 20px;
+  color: green;
+  margin: 5px;
+  list-style-type: none;
+}
+
+.btn{
+   color: red;
+   font-weight: bold;
+   padding: 5px;
+   border: none;
+   border-radius: 5px;
+   cursor: pointer;
+   box-shadow: 2px 2px 5px rgb(212, 212, 212);
+   margin-top: 20px;
+   margin-left: 10px;
+   font-family: monospace;
+   height: 40px;
+   width: 120px;
+   font-size: 16px;
+}
+
+.btn:hover{
+   background-color: black;
+   color: white;
+}
